@@ -1,0 +1,13 @@
+/* custom.css */
+body { font-family: Inter, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial; background: #f5f7fb; color: #0b1220; }
+.card { border: none; border-radius: 12px; box-shadow: 0 6px 18px rgba(12,20,40,0.06); }
+.navbar { background: #ffffff; }
+.btn-primary { background: linear-gradient(180deg,#4f46e5,#4338ca); border: none; }
+a { color: #374151; text-decoration: none; }
+a:hover { text-decoration: underline; }
+.table td, .table th { vertical-align: middle; }
+.habit-card { transition: transform .12s ease, box-shadow .12s ease; }
+.habit-card:hover { transform: translateY(-4px); box-shadow: 0 8px 22px rgba(12,20,40,0.08); }
+.calendar-day { min-height: 72px; }
+.badge-done { background: linear-gradient(90deg,#10b981,#059669); color: white; }
+.small-muted { color: #6b7280; font-size: .92rem; }
