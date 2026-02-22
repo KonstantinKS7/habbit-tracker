@@ -1,0 +1,494 @@
+=== FileLogger initialized at Wed Nov 19 23:46:07 MSK 2025 ===
+REQUEST: GET / FROM 127.0.0.1 with message null
+RESPONSE: GET / -> Status: 200
+REQUEST: GET / FROM 127.0.0.1 with message null
+RESPONSE: GET / -> Status: 200
+REQUEST: GET / FROM 0:0:0:0:0:0:0:1 with message null
+RESPONSE: GET / -> Status: 200
+REQUEST: GET /static/css/custom.css FROM 0:0:0:0:0:0:0:1 with message null
+REQUEST: GET /static/img/undraw_habit.svg FROM 0:0:0:0:0:0:0:1 with message null
+REQUEST: GET /static/js/app.js FROM 0:0:0:0:0:0:0:1 with message null
+RESPONSE: GET /static/css/custom.css -> Status: 200
+RESPONSE: GET /static/img/undraw_habit.svg -> Status: 200
+RESPONSE: GET /static/js/app.js -> Status: 200
+REQUEST: GET /login FROM 0:0:0:0:0:0:0:1 with message null
+RESPONSE: GET /login -> Status: 200
+REQUEST: GET /static/css/custom.css FROM 0:0:0:0:0:0:0:1 with message null
+REQUEST: GET /static/js/app.js FROM 0:0:0:0:0:0:0:1 with message null
+REQUEST: POST /login FROM 0:0:0:0:0:0:0:1 with message null
+RESPONSE: POST /login -> Status: 302
+REQUEST: GET /dashboard FROM 0:0:0:0:0:0:0:1 with message null
+RESPONSE: GET /dashboard -> Status: 200
+REQUEST: GET /static/css/custom.css FROM 0:0:0:0:0:0:0:1 with message null
+REQUEST: GET /static/js/app.js FROM 0:0:0:0:0:0:0:1 with message null
+RESPONSE: GET /static/js/app.js -> Status: 200
+RESPONSE: GET /static/css/custom.css -> Status: 200
+REQUEST: GET / FROM 0:0:0:0:0:0:0:1 with message null
+RESPONSE: GET / -> Status: 200
+REQUEST: GET /static/css/custom.css FROM 0:0:0:0:0:0:0:1 with message null
+REQUEST: GET /static/img/undraw_habit.svg FROM 0:0:0:0:0:0:0:1 with message null
+REQUEST: GET /static/js/app.js FROM 0:0:0:0:0:0:0:1 with message null
+RESPONSE: GET /static/css/custom.css -> Status: 200
+RESPONSE: GET /static/js/app.js -> Status: 200
+RESPONSE: GET /static/img/undraw_habit.svg -> Status: 200
+REQUEST: GET /login FROM 0:0:0:0:0:0:0:1 with message null
+RESPONSE: GET /login -> Status: 200
+REQUEST: GET /static/css/custom.css FROM 0:0:0:0:0:0:0:1 with message null
+REQUEST: GET /static/js/app.js FROM 0:0:0:0:0:0:0:1 with message null
+REQUEST: POST /login FROM 0:0:0:0:0:0:0:1 with message null
+RESPONSE: POST /login -> Status: 302
+REQUEST: GET /dashboard FROM 0:0:0:0:0:0:0:1 with message null
+RESPONSE: GET /dashboard -> Status: 200
+REQUEST: GET /static/css/custom.css FROM 0:0:0:0:0:0:0:1 with message null
+REQUEST: GET /static/js/app.js FROM 0:0:0:0:0:0:0:1 with message null
+RESPONSE: GET /static/js/app.js -> Status: 200
+RESPONSE: GET /static/css/custom.css -> Status: 200
+REQUEST: GET /habits/new FROM 0:0:0:0:0:0:0:1 with message null
+RESPONSE: GET /habits/new -> Status: 200
+REQUEST: GET /static/css/custom.css FROM 0:0:0:0:0:0:0:1 with message null
+REQUEST: GET /static/js/app.js FROM 0:0:0:0:0:0:0:1 with message null
+RESPONSE: GET /static/js/app.js -> Status: 200
+RESPONSE: GET /static/css/custom.css -> Status: 200
+REQUEST: GET /habits/new FROM 0:0:0:0:0:0:0:1 with message categoryId=5
+RESPONSE: GET /habits/new -> Status: 200
+REQUEST: GET /static/css/custom.css FROM 0:0:0:0:0:0:0:1 with message null
+REQUEST: GET /static/js/app.js FROM 0:0:0:0:0:0:0:1 with message null
+RESPONSE: GET /static/js/app.js -> Status: 200RESPONSE: GET /static/css/custom.css -> Status: 200
+
+REQUEST: GET /habits/new FROM 0:0:0:0:0:0:0:1 with message habitId=27
+RESPONSE: GET /habits/new -> Status: 200
+REQUEST: GET /static/css/custom.css FROM 0:0:0:0:0:0:0:1 with message null
+REQUEST: GET /static/js/app.js FROM 0:0:0:0:0:0:0:1 with message null
+RESPONSE: GET /static/js/app.js -> Status: 200RESPONSE: GET /static/css/custom.css -> Status: 200
+
+REQUEST: POST /habits/new FROM 0:0:0:0:0:0:0:1 with message null
+RESPONSE: POST /habits/new -> Status: 302
+REQUEST: GET /dashboard FROM 0:0:0:0:0:0:0:1 with message null
+RESPONSE: GET /dashboard -> Status: 200
+REQUEST: GET /static/css/custom.css FROM 0:0:0:0:0:0:0:1 with message null
+REQUEST: GET /static/js/app.js FROM 0:0:0:0:0:0:0:1 with message null
+RESPONSE: GET /static/css/custom.css -> Status: 200RESPONSE: GET /static/js/app.js -> Status: 200
+
+REQUEST: GET /habits/edit FROM 0:0:0:0:0:0:0:1 with message habitId=50
+RESPONSE: GET /habits/edit -> Status: 200
+REQUEST: GET /static/css/custom.css FROM 0:0:0:0:0:0:0:1 with message null
+RESPONSE: GET /static/css/custom.css -> Status: 200
+REQUEST: GET /static/js/app.js FROM 0:0:0:0:0:0:0:1 with message null
+RESPONSE: GET /static/js/app.js -> Status: 200
+REQUEST: POST /habits/edit FROM 0:0:0:0:0:0:0:1 with message null
+RESPONSE: POST /habits/edit -> Status: 302
+REQUEST: GET /habits FROM 0:0:0:0:0:0:0:1 with message success=habit_updated
+RESPONSE: GET /habits -> Status: 200
+REQUEST: GET /static/css/custom.css FROM 0:0:0:0:0:0:0:1 with message null
+REQUEST: GET /static/js/app.js FROM 0:0:0:0:0:0:0:1 with message null
+RESPONSE: GET /static/js/app.js -> Status: 200
+RESPONSE: GET /static/css/custom.css -> Status: 200
+REQUEST: POST /habits FROM 0:0:0:0:0:0:0:1 with message null
+RESPONSE: POST /habits -> Status: 302
+REQUEST: GET /habits FROM 0:0:0:0:0:0:0:1 with message success=true
+RESPONSE: GET /habits -> Status: 200
+REQUEST: GET /static/css/custom.css FROM 0:0:0:0:0:0:0:1 with message null
+REQUEST: GET /static/js/app.js FROM 0:0:0:0:0:0:0:1 with message null
+RESPONSE: GET /static/js/app.js -> Status: 200
+RESPONSE: GET /static/css/custom.css -> Status: 200
+REQUEST: GET /calendar FROM 0:0:0:0:0:0:0:1 with message null
+REQUEST: GET /static/css/custom.css FROM 0:0:0:0:0:0:0:1 with message null
+RESPONSE: GET /static/css/custom.css -> Status: 200
+RESPONSE: GET /calendar -> Status: 200
+REQUEST: GET /static/js/app.js FROM 0:0:0:0:0:0:0:1 with message null
+RESPONSE: GET /static/js/app.js -> Status: 200
+REQUEST: GET /habits FROM 0:0:0:0:0:0:0:1 with message null
+RESPONSE: GET /habits -> Status: 200
+REQUEST: GET /static/css/custom.css FROM 0:0:0:0:0:0:0:1 with message null
+REQUEST: GET /static/js/app.js FROM 0:0:0:0:0:0:0:1 with message null
+RESPONSE: GET /static/css/custom.css -> Status: 200RESPONSE: GET /static/js/app.js -> Status: 200
+
+REQUEST: GET /friends FROM 0:0:0:0:0:0:0:1 with message null
+RESPONSE: GET /friends -> Status: 200
+REQUEST: GET /static/css/custom.css FROM 0:0:0:0:0:0:0:1 with message null
+RESPONSE: GET /static/css/custom.css -> Status: 200
+REQUEST: GET /static/js/app.js FROM 0:0:0:0:0:0:0:1 with message null
+RESPONSE: GET /static/js/app.js -> Status: 200
+REQUEST: GET /habits FROM 0:0:0:0:0:0:0:1 with message null
+RESPONSE: GET /habits -> Status: 200
+REQUEST: GET /static/css/custom.css FROM 0:0:0:0:0:0:0:1 with message null
+RESPONSE: GET /static/css/custom.css -> Status: 200
+REQUEST: GET /static/js/app.js FROM 0:0:0:0:0:0:0:1 with message null
+RESPONSE: GET /static/js/app.js -> Status: 200
+REQUEST: GET /dashboard FROM 0:0:0:0:0:0:0:1 with message null
+RESPONSE: GET /dashboard -> Status: 200
+REQUEST: GET /static/css/custom.css FROM 0:0:0:0:0:0:0:1 with message null
+REQUEST: GET /static/js/app.js FROM 0:0:0:0:0:0:0:1 with message null
+RESPONSE: GET /static/css/custom.css -> Status: 200
+RESPONSE: GET /static/js/app.js -> Status: 200
+REQUEST: POST /dashboard FROM 0:0:0:0:0:0:0:1 with message null
+RESPONSE: POST /dashboard -> Status: 302
+REQUEST: GET /dashboard FROM 0:0:0:0:0:0:0:1 with message success=true
+REQUEST: POST /dashboard FROM 0:0:0:0:0:0:0:1 with message null
+RESPONSE: POST /dashboard -> Status: 302
+REQUEST: GET /dashboard FROM 0:0:0:0:0:0:0:1 with message success=true
+RESPONSE: GET /dashboard -> Status: 200
+RESPONSE: GET /dashboard -> Status: 200
+REQUEST: GET /static/css/custom.css FROM 0:0:0:0:0:0:0:1 with message null
+REQUEST: GET /static/js/app.js FROM 0:0:0:0:0:0:0:1 with message null
+RESPONSE: GET /static/css/custom.css -> Status: 200
+RESPONSE: GET /static/js/app.js -> Status: 200
+REQUEST: POST /dashboard FROM 0:0:0:0:0:0:0:1 with message null
+REQUEST: POST /dashboard FROM 0:0:0:0:0:0:0:1 with message null
+RESPONSE: POST /dashboard -> Status: 302
+REQUEST: POST /dashboard FROM 0:0:0:0:0:0:0:1 with message null
+RESPONSE: POST /dashboard -> Status: 302
+RESPONSE: POST /dashboard -> Status: 302
+REQUEST: GET /dashboard FROM 0:0:0:0:0:0:0:1 with message success=true
+REQUEST: POST /dashboard FROM 0:0:0:0:0:0:0:1 with message null
+RESPONSE: POST /dashboard -> Status: 302
+REQUEST: GET /dashboard FROM 0:0:0:0:0:0:0:1 with message success=true
+RESPONSE: GET /dashboard -> Status: 200
+RESPONSE: GET /dashboard -> Status: 200
+REQUEST: GET /static/css/custom.css FROM 0:0:0:0:0:0:0:1 with message null
+REQUEST: GET /static/js/app.js FROM 0:0:0:0:0:0:0:1 with message null
+RESPONSE: GET /static/css/custom.css -> Status: 200
+RESPONSE: GET /static/js/app.js -> Status: 200
+REQUEST: GET /calendar FROM 0:0:0:0:0:0:0:1 with message null
+RESPONSE: GET /calendar -> Status: 200
+REQUEST: GET /static/css/custom.css FROM 0:0:0:0:0:0:0:1 with message null
+REQUEST: GET /static/js/app.js FROM 0:0:0:0:0:0:0:1 with message null
+RESPONSE: GET /static/js/app.js -> Status: 200RESPONSE: GET /static/css/custom.css -> Status: 200
+
+REQUEST: GET /calendar FROM 0:0:0:0:0:0:0:1 with message habitId=49&month=11&year=2025
+RESPONSE: GET /calendar -> Status: 200
+REQUEST: GET /static/css/custom.css FROM 0:0:0:0:0:0:0:1 with message null
+REQUEST: GET /static/js/app.js FROM 0:0:0:0:0:0:0:1 with message null
+RESPONSE: GET /static/js/app.js -> Status: 200RESPONSE: GET /static/css/custom.css -> Status: 200
+
+REQUEST: GET /calendar FROM 0:0:0:0:0:0:0:1 with message habitId=35&month=11&year=2025
+RESPONSE: GET /calendar -> Status: 200
+REQUEST: GET /static/css/custom.css FROM 0:0:0:0:0:0:0:1 with message null
+REQUEST: GET /static/js/app.js FROM 0:0:0:0:0:0:0:1 with message null
+RESPONSE: GET /static/css/custom.css -> Status: 200RESPONSE: GET /static/js/app.js -> Status: 200
+
+REQUEST: GET /friends FROM 0:0:0:0:0:0:0:1 with message username=ZaRiso
+RESPONSE: GET /friends -> Status: 302
+REQUEST: GET /profile FROM 0:0:0:0:0:0:0:1 with message username=ZaRiso
+RESPONSE: GET /profile -> Status: 200
+REQUEST: GET /static/css/custom.css FROM 0:0:0:0:0:0:0:1 with message null
+REQUEST: GET /static/js/app.js FROM 0:0:0:0:0:0:0:1 with message null
+RESPONSE: GET /static/js/app.js -> Status: 200RESPONSE: GET /static/css/custom.css -> Status: 200
+
+REQUEST: GET /static/css/custom.css FROM 0:0:0:0:0:0:0:1 with message null
+REQUEST: GET /.well-known/appspecific/com.chrome.devtools.json FROM 0:0:0:0:0:0:0:1 with message null
+RESPONSE: GET /static/css/custom.css -> Status: 200RESPONSE: GET /.well-known/appspecific/com.chrome.devtools.json -> Status: 200
+
+REQUEST: GET /profile FROM 0:0:0:0:0:0:0:1 with message username=ZaRiso
+RESPONSE: GET /profile -> Status: 200
+REQUEST: GET /.well-known/appspecific/com.chrome.devtools.json FROM 0:0:0:0:0:0:0:1 with message null
+REQUEST: GET /static/css/custom.css FROM 0:0:0:0:0:0:0:1 with message null
+REQUEST: GET /static/js/app.js FROM 0:0:0:0:0:0:0:1 with message null
+RESPONSE: GET /static/css/custom.css -> Status: 200RESPONSE: GET /static/js/app.js -> Status: 200
+
+RESPONSE: GET /.well-known/appspecific/com.chrome.devtools.json -> Status: 200
+REQUEST: GET /profile FROM 0:0:0:0:0:0:0:1 with message null
+REQUEST: GET /profile FROM 0:0:0:0:0:0:0:1 with message null
+REQUEST: GET /login FROM 0:0:0:0:0:0:0:1 with message null
+RESPONSE: GET /login -> Status: 200
+REQUEST: GET /static/css/custom.css FROM 0:0:0:0:0:0:0:1 with message null
+REQUEST: GET /static/js/app.js FROM 0:0:0:0:0:0:0:1 with message null
+REQUEST: POST /login FROM 0:0:0:0:0:0:0:1 with message null
+RESPONSE: POST /login -> Status: 302
+REQUEST: GET /dashboard FROM 0:0:0:0:0:0:0:1 with message null
+RESPONSE: GET /dashboard -> Status: 200
+REQUEST: GET /static/css/custom.css FROM 0:0:0:0:0:0:0:1 with message null
+REQUEST: GET /static/js/app.js FROM 0:0:0:0:0:0:0:1 with message null
+RESPONSE: GET /static/css/custom.css -> Status: 200
+RESPONSE: GET /static/js/app.js -> Status: 200
+REQUEST: GET /admin FROM 0:0:0:0:0:0:0:1 with message null
+RESPONSE: GET /admin -> Status: 200
+REQUEST: GET /static/css/custom.css FROM 0:0:0:0:0:0:0:1 with message null
+REQUEST: GET /static/js/app.js FROM 0:0:0:0:0:0:0:1 with message null
+RESPONSE: GET /static/css/custom.css -> Status: 200
+RESPONSE: GET /static/js/app.js -> Status: 200
+REQUEST: POST /admin FROM 0:0:0:0:0:0:0:1 with message null
+RESPONSE: POST /admin -> Status: 302
+REQUEST: GET /admin FROM 0:0:0:0:0:0:0:1 with message success=true
+RESPONSE: GET /admin -> Status: 200
+REQUEST: GET /static/css/custom.css FROM 0:0:0:0:0:0:0:1 with message null
+REQUEST: GET /static/js/app.js FROM 0:0:0:0:0:0:0:1 with message null
+RESPONSE: GET /static/css/custom.css -> Status: 200
+RESPONSE: GET /static/js/app.js -> Status: 200
+REQUEST: POST /admin FROM 0:0:0:0:0:0:0:1 with message success=true
+RESPONSE: POST /admin -> Status: 302
+REQUEST: GET /admin FROM 0:0:0:0:0:0:0:1 with message success=true
+RESPONSE: GET /admin -> Status: 200
+REQUEST: GET /static/css/custom.css FROM 0:0:0:0:0:0:0:1 with message null
+RESPONSE: GET /static/css/custom.css -> Status: 200
+REQUEST: GET /static/js/app.js FROM 0:0:0:0:0:0:0:1 with message null
+RESPONSE: GET /static/js/app.js -> Status: 200
+REQUEST: GET /favicon.ico FROM 0:0:0:0:0:0:0:1 with message null
+RESPONSE: GET /favicon.ico -> Status: 302
+=== FileLogger initialized at Sat Nov 22 09:11:53 MSK 2025 ===
+REQUEST: GET / FROM 127.0.0.1 with message null
+RESPONSE: GET / -> Status: 200
+REQUEST: GET / FROM 127.0.0.1 with message null
+RESPONSE: GET / -> Status: 200
+REQUEST: GET / FROM 0:0:0:0:0:0:0:1 with message null
+RESPONSE: GET / -> Status: 200
+REQUEST: GET /static/css/custom.css FROM 0:0:0:0:0:0:0:1 with message null
+REQUEST: GET /static/img/undraw_habit.svg FROM 0:0:0:0:0:0:0:1 with message null
+REQUEST: GET /static/js/app.js FROM 0:0:0:0:0:0:0:1 with message null
+RESPONSE: GET /static/js/app.js -> Status: 200
+RESPONSE: GET /static/img/undraw_habit.svg -> Status: 200
+RESPONSE: GET /static/css/custom.css -> Status: 200
+REQUEST: GET /favicon.ico FROM 0:0:0:0:0:0:0:1 with message null
+REQUEST: GET /register FROM 0:0:0:0:0:0:0:1 with message null
+RESPONSE: GET /register -> Status: 200
+REQUEST: GET /favicon.ico FROM 0:0:0:0:0:0:0:1 with message null
+REQUEST: GET /favicon.ico FROM 0:0:0:0:0:0:0:1 with message null
+REQUEST: GET /login FROM 0:0:0:0:0:0:0:1 with message null
+RESPONSE: GET /login -> Status: 200
+REQUEST: GET /static/css/custom.css FROM 0:0:0:0:0:0:0:1 with message null
+REQUEST: GET /static/js/app.js FROM 0:0:0:0:0:0:0:1 with message null
+REQUEST: GET /favicon.ico FROM 0:0:0:0:0:0:0:1 with message null
+REQUEST: POST /login FROM 0:0:0:0:0:0:0:1 with message null
+RESPONSE: POST /login -> Status: 302
+REQUEST: GET /dashboard FROM 0:0:0:0:0:0:0:1 with message null
+RESPONSE: GET /dashboard -> Status: 200
+REQUEST: GET /static/css/custom.css FROM 0:0:0:0:0:0:0:1 with message null
+REQUEST: GET /static/js/app.js FROM 0:0:0:0:0:0:0:1 with message null
+RESPONSE: GET /static/js/app.js -> Status: 200
+RESPONSE: GET /static/css/custom.css -> Status: 200
+REQUEST: GET /favicon.ico FROM 0:0:0:0:0:0:0:1 with message null
+RESPONSE: GET /favicon.ico -> Status: 200
+REQUEST: POST /dashboard FROM 0:0:0:0:0:0:0:1 with message null
+RESPONSE: POST /dashboard -> Status: 302
+REQUEST: GET /dashboard FROM 0:0:0:0:0:0:0:1 with message success=true
+RESPONSE: GET /dashboard -> Status: 200
+REQUEST: GET /static/css/custom.css FROM 0:0:0:0:0:0:0:1 with message null
+REQUEST: GET /static/js/app.js FROM 0:0:0:0:0:0:0:1 with message null
+RESPONSE: GET /static/js/app.js -> Status: 200
+RESPONSE: GET /static/css/custom.css -> Status: 200
+REQUEST: GET /favicon.ico FROM 0:0:0:0:0:0:0:1 with message null
+RESPONSE: GET /favicon.ico -> Status: 200
+REQUEST: POST /dashboard FROM 0:0:0:0:0:0:0:1 with message null
+RESPONSE: POST /dashboard -> Status: 302
+REQUEST: GET /dashboard FROM 0:0:0:0:0:0:0:1 with message success=true
+RESPONSE: GET /dashboard -> Status: 200
+REQUEST: GET /static/css/custom.css FROM 0:0:0:0:0:0:0:1 with message null
+REQUEST: GET /static/js/app.js FROM 0:0:0:0:0:0:0:1 with message null
+RESPONSE: GET /static/js/app.js -> Status: 200
+RESPONSE: GET /static/css/custom.css -> Status: 200
+REQUEST: GET /favicon.ico FROM 0:0:0:0:0:0:0:1 with message null
+RESPONSE: GET /favicon.ico -> Status: 200
+REQUEST: POST /dashboard FROM 0:0:0:0:0:0:0:1 with message null
+RESPONSE: POST /dashboard -> Status: 302
+REQUEST: GET /dashboard FROM 0:0:0:0:0:0:0:1 with message success=true
+RESPONSE: GET /dashboard -> Status: 200
+REQUEST: GET /static/css/custom.css FROM 0:0:0:0:0:0:0:1 with message null
+REQUEST: GET /static/js/app.js FROM 0:0:0:0:0:0:0:1 with message null
+RESPONSE: GET /static/css/custom.css -> Status: 200RESPONSE: GET /static/js/app.js -> Status: 200
+
+REQUEST: GET /favicon.ico FROM 0:0:0:0:0:0:0:1 with message null
+RESPONSE: GET /favicon.ico -> Status: 200
+REQUEST: POST /dashboard FROM 0:0:0:0:0:0:0:1 with message null
+REQUEST: POST /dashboard FROM 0:0:0:0:0:0:0:1 with message null
+RESPONSE: POST /dashboard -> Status: 302
+RESPONSE: POST /dashboard -> Status: 302
+REQUEST: GET /dashboard FROM 0:0:0:0:0:0:0:1 with message success=true
+RESPONSE: GET /dashboard -> Status: 200
+REQUEST: GET /static/js/app.js FROM 0:0:0:0:0:0:0:1 with message null
+REQUEST: GET /static/css/custom.css FROM 0:0:0:0:0:0:0:1 with message null
+RESPONSE: GET /static/js/app.js -> Status: 200
+RESPONSE: GET /static/css/custom.css -> Status: 200
+REQUEST: GET /favicon.ico FROM 0:0:0:0:0:0:0:1 with message null
+RESPONSE: GET /favicon.ico -> Status: 200
+REQUEST: POST /dashboard FROM 0:0:0:0:0:0:0:1 with message null
+RESPONSE: POST /dashboard -> Status: 302
+REQUEST: GET /dashboard FROM 0:0:0:0:0:0:0:1 with message success=true
+RESPONSE: GET /dashboard -> Status: 200
+REQUEST: GET /static/js/app.js FROM 0:0:0:0:0:0:0:1 with message null
+REQUEST: GET /static/css/custom.css FROM 0:0:0:0:0:0:0:1 with message null
+RESPONSE: GET /static/css/custom.css -> Status: 200
+RESPONSE: GET /static/js/app.js -> Status: 200
+REQUEST: GET /favicon.ico FROM 0:0:0:0:0:0:0:1 with message null
+RESPONSE: GET /favicon.ico -> Status: 200
+REQUEST: GET /habits/edit FROM 0:0:0:0:0:0:0:1 with message habitId=36
+RESPONSE: GET /habits/edit -> Status: 200
+REQUEST: GET /static/css/custom.css FROM 0:0:0:0:0:0:0:1 with message null
+REQUEST: GET /static/js/app.js FROM 0:0:0:0:0:0:0:1 with message null
+RESPONSE: GET /static/js/app.js -> Status: 200
+RESPONSE: GET /static/css/custom.css -> Status: 200
+REQUEST: GET /favicon.ico FROM 0:0:0:0:0:0:0:1 with message null
+RESPONSE: GET /favicon.ico -> Status: 200
+REQUEST: POST /habits/edit FROM 0:0:0:0:0:0:0:1 with message null
+RESPONSE: POST /habits/edit -> Status: 302
+REQUEST: GET /habits FROM 0:0:0:0:0:0:0:1 with message success=habit_updated
+RESPONSE: GET /habits -> Status: 200
+REQUEST: GET /static/js/app.js FROM 0:0:0:0:0:0:0:1 with message null
+REQUEST: GET /static/css/custom.css FROM 0:0:0:0:0:0:0:1 with message null
+RESPONSE: GET /static/css/custom.css -> Status: 200RESPONSE: GET /static/js/app.js -> Status: 200
+
+REQUEST: GET /favicon.ico FROM 0:0:0:0:0:0:0:1 with message null
+RESPONSE: GET /favicon.ico -> Status: 200
+REQUEST: GET /habits FROM 0:0:0:0:0:0:0:1 with message null
+RESPONSE: GET /habits -> Status: 200
+REQUEST: GET /static/css/custom.css FROM 0:0:0:0:0:0:0:1 with message null
+REQUEST: GET /static/js/app.js FROM 0:0:0:0:0:0:0:1 with message null
+RESPONSE: GET /static/js/app.js -> Status: 200RESPONSE: GET /static/css/custom.css -> Status: 200
+
+REQUEST: GET /favicon.ico FROM 0:0:0:0:0:0:0:1 with message null
+RESPONSE: GET /favicon.ico -> Status: 200
+REQUEST: POST /habits FROM 0:0:0:0:0:0:0:1 with message null
+RESPONSE: POST /habits -> Status: 302
+REQUEST: GET /habits FROM 0:0:0:0:0:0:0:1 with message success=true
+RESPONSE: GET /habits -> Status: 200
+REQUEST: GET /static/css/custom.css FROM 0:0:0:0:0:0:0:1 with message null
+REQUEST: GET /static/js/app.js FROM 0:0:0:0:0:0:0:1 with message null
+RESPONSE: GET /static/js/app.js -> Status: 200RESPONSE: GET /static/css/custom.css -> Status: 200
+
+REQUEST: GET /favicon.ico FROM 0:0:0:0:0:0:0:1 with message null
+RESPONSE: GET /favicon.ico -> Status: 200
+REQUEST: POST /habits FROM 0:0:0:0:0:0:0:1 with message null
+RESPONSE: POST /habits -> Status: 302
+REQUEST: GET /habits FROM 0:0:0:0:0:0:0:1 with message success=true
+RESPONSE: GET /habits -> Status: 200
+REQUEST: GET /static/js/app.js FROM 0:0:0:0:0:0:0:1 with message null
+REQUEST: GET /static/css/custom.css FROM 0:0:0:0:0:0:0:1 with message null
+RESPONSE: GET /static/css/custom.css -> Status: 200
+RESPONSE: GET /static/js/app.js -> Status: 200
+REQUEST: GET /favicon.ico FROM 0:0:0:0:0:0:0:1 with message null
+RESPONSE: GET /favicon.ico -> Status: 200
+REQUEST: GET /friends FROM 0:0:0:0:0:0:0:1 with message null
+RESPONSE: GET /friends -> Status: 200
+REQUEST: GET /static/css/custom.css FROM 0:0:0:0:0:0:0:1 with message null
+REQUEST: GET /static/js/app.js FROM 0:0:0:0:0:0:0:1 with message null
+RESPONSE: GET /static/css/custom.css -> Status: 200
+RESPONSE: GET /static/js/app.js -> Status: 200
+REQUEST: GET /favicon.ico FROM 0:0:0:0:0:0:0:1 with message null
+RESPONSE: GET /favicon.ico -> Status: 200
+REQUEST: GET /profile FROM 0:0:0:0:0:0:0:1 with message username=kris
+RESPONSE: GET /profile -> Status: 200
+REQUEST: GET /static/css/custom.css FROM 0:0:0:0:0:0:0:1 with message null
+REQUEST: GET /static/js/app.js FROM 0:0:0:0:0:0:0:1 with message null
+RESPONSE: GET /static/js/app.js -> Status: 200RESPONSE: GET /static/css/custom.css -> Status: 200
+
+REQUEST: GET /favicon.ico FROM 0:0:0:0:0:0:0:1 with message null
+RESPONSE: GET /favicon.ico -> Status: 200
+REQUEST: GET /friends FROM 0:0:0:0:0:0:0:1 with message null
+RESPONSE: GET /friends -> Status: 200
+REQUEST: GET /static/css/custom.css FROM 0:0:0:0:0:0:0:1 with message null
+REQUEST: GET /static/js/app.js FROM 0:0:0:0:0:0:0:1 with message null
+RESPONSE: GET /static/css/custom.css -> Status: 200RESPONSE: GET /static/js/app.js -> Status: 200
+
+REQUEST: GET /favicon.ico FROM 0:0:0:0:0:0:0:1 with message null
+RESPONSE: GET /favicon.ico -> Status: 200
+REQUEST: GET /friends FROM 0:0:0:0:0:0:0:1 with message search=tema
+RESPONSE: GET /friends -> Status: 200
+REQUEST: GET /static/css/custom.css FROM 0:0:0:0:0:0:0:1 with message null
+REQUEST: GET /static/js/app.js FROM 0:0:0:0:0:0:0:1 with message null
+RESPONSE: GET /static/js/app.js -> Status: 200RESPONSE: GET /static/css/custom.css -> Status: 200
+
+REQUEST: GET /favicon.ico FROM 0:0:0:0:0:0:0:1 with message null
+RESPONSE: GET /favicon.ico -> Status: 200
+REQUEST: POST /friends FROM 0:0:0:0:0:0:0:1 with message null
+RESPONSE: POST /friends -> Status: 302
+REQUEST: GET /friends FROM 0:0:0:0:0:0:0:1 with message success=true
+RESPONSE: GET /friends -> Status: 200
+REQUEST: GET /static/css/custom.css FROM 0:0:0:0:0:0:0:1 with message null
+REQUEST: GET /static/js/app.js FROM 0:0:0:0:0:0:0:1 with message null
+RESPONSE: GET /static/js/app.js -> Status: 200RESPONSE: GET /static/css/custom.css -> Status: 200
+
+REQUEST: GET /favicon.ico FROM 0:0:0:0:0:0:0:1 with message null
+RESPONSE: GET /favicon.ico -> Status: 200
+REQUEST: GET /calendar FROM 0:0:0:0:0:0:0:1 with message null
+REQUEST: GET /static/css/custom.css FROM 0:0:0:0:0:0:0:1 with message null
+RESPONSE: GET /static/css/custom.css -> Status: 200
+RESPONSE: GET /calendar -> Status: 200
+REQUEST: GET /static/js/app.js FROM 0:0:0:0:0:0:0:1 with message null
+RESPONSE: GET /static/js/app.js -> Status: 200
+REQUEST: GET /favicon.ico FROM 0:0:0:0:0:0:0:1 with message null
+RESPONSE: GET /favicon.ico -> Status: 200
+REQUEST: GET /calendar FROM 0:0:0:0:0:0:0:1 with message habitId=38&month=11&year=2025
+RESPONSE: GET /calendar -> Status: 200
+REQUEST: GET /static/css/custom.css FROM 0:0:0:0:0:0:0:1 with message null
+REQUEST: GET /static/js/app.js FROM 0:0:0:0:0:0:0:1 with message null
+RESPONSE: GET /static/css/custom.css -> Status: 200RESPONSE: GET /static/js/app.js -> Status: 200
+
+REQUEST: GET /favicon.ico FROM 0:0:0:0:0:0:0:1 with message null
+RESPONSE: GET /favicon.ico -> Status: 200
+REQUEST: GET /calendar FROM 0:0:0:0:0:0:0:1 with message habitId=40&month=11&year=2025
+RESPONSE: GET /calendar -> Status: 200
+REQUEST: GET /static/js/app.js FROM 0:0:0:0:0:0:0:1 with message null
+REQUEST: GET /static/css/custom.css FROM 0:0:0:0:0:0:0:1 with message null
+RESPONSE: GET /static/js/app.js -> Status: 200RESPONSE: GET /static/css/custom.css -> Status: 200
+
+REQUEST: GET /favicon.ico FROM 0:0:0:0:0:0:0:1 with message null
+RESPONSE: GET /favicon.ico -> Status: 200
+REQUEST: GET /calendar FROM 0:0:0:0:0:0:0:1 with message habitId=39&month=11&year=2025
+RESPONSE: GET /calendar -> Status: 200
+REQUEST: GET /static/js/app.js FROM 0:0:0:0:0:0:0:1 with message null
+REQUEST: GET /static/css/custom.css FROM 0:0:0:0:0:0:0:1 with message null
+RESPONSE: GET /static/css/custom.css -> Status: 200
+RESPONSE: GET /static/js/app.js -> Status: 200
+REQUEST: GET /favicon.ico FROM 0:0:0:0:0:0:0:1 with message null
+RESPONSE: GET /favicon.ico -> Status: 200
+REQUEST: GET /dashboard FROM 0:0:0:0:0:0:0:1 with message null
+RESPONSE: GET /dashboard -> Status: 200
+REQUEST: GET /static/css/custom.css FROM 0:0:0:0:0:0:0:1 with message null
+REQUEST: GET /static/js/app.js FROM 0:0:0:0:0:0:0:1 with message null
+RESPONSE: GET /static/js/app.js -> Status: 200RESPONSE: GET /static/css/custom.css -> Status: 200
+
+REQUEST: GET /favicon.ico FROM 0:0:0:0:0:0:0:1 with message null
+RESPONSE: GET /favicon.ico -> Status: 200
+REQUEST: GET /profile FROM 0:0:0:0:0:0:0:1 with message null
+RESPONSE: GET /profile -> Status: 200
+REQUEST: GET /static/js/app.js FROM 0:0:0:0:0:0:0:1 with message nullREQUEST: GET /static/css/custom.css FROM 0:0:0:0:0:0:0:1 with message null
+
+RESPONSE: GET /static/css/custom.css -> Status: 200
+RESPONSE: GET /static/js/app.js -> Status: 200
+REQUEST: GET /favicon.ico FROM 0:0:0:0:0:0:0:1 with message null
+RESPONSE: GET /favicon.ico -> Status: 200
+REQUEST: GET /dashboard FROM 0:0:0:0:0:0:0:1 with message null
+RESPONSE: GET /dashboard -> Status: 200
+REQUEST: GET /static/css/custom.css FROM 0:0:0:0:0:0:0:1 with message null
+REQUEST: GET /static/js/app.js FROM 0:0:0:0:0:0:0:1 with message null
+RESPONSE: GET /static/css/custom.css -> Status: 200RESPONSE: GET /static/js/app.js -> Status: 200
+
+REQUEST: GET /favicon.ico FROM 0:0:0:0:0:0:0:1 with message null
+RESPONSE: GET /favicon.ico -> Status: 200
+REQUEST: POST /dashboard FROM 0:0:0:0:0:0:0:1 with message null
+RESPONSE: POST /dashboard -> Status: 302
+REQUEST: GET /dashboard FROM 0:0:0:0:0:0:0:1 with message success=true
+RESPONSE: GET /dashboard -> Status: 200
+REQUEST: GET /static/css/custom.css FROM 0:0:0:0:0:0:0:1 with message null
+REQUEST: GET /static/js/app.js FROM 0:0:0:0:0:0:0:1 with message null
+RESPONSE: GET /static/js/app.js -> Status: 200RESPONSE: GET /static/css/custom.css -> Status: 200
+
+REQUEST: GET /favicon.ico FROM 0:0:0:0:0:0:0:1 with message null
+RESPONSE: GET /favicon.ico -> Status: 200
+REQUEST: GET /admin FROM 0:0:0:0:0:0:0:1 with message null
+RESPONSE: GET /admin -> Status: 200
+REQUEST: GET /static/js/app.js FROM 0:0:0:0:0:0:0:1 with message null
+REQUEST: GET /static/css/custom.css FROM 0:0:0:0:0:0:0:1 with message null
+RESPONSE: GET /static/css/custom.css -> Status: 200RESPONSE: GET /static/js/app.js -> Status: 200
+
+REQUEST: GET /favicon.ico FROM 0:0:0:0:0:0:0:1 with message null
+RESPONSE: GET /favicon.ico -> Status: 200
+REQUEST: POST /admin FROM 0:0:0:0:0:0:0:1 with message null
+RESPONSE: POST /admin -> Status: 302
+REQUEST: GET /admin FROM 0:0:0:0:0:0:0:1 with message success=true
+RESPONSE: GET /admin -> Status: 200
+REQUEST: GET /static/css/custom.css FROM 0:0:0:0:0:0:0:1 with message null
+REQUEST: GET /static/js/app.js FROM 0:0:0:0:0:0:0:1 with message null
+RESPONSE: GET /static/js/app.js -> Status: 200
+RESPONSE: GET /static/css/custom.css -> Status: 200
+REQUEST: GET /favicon.ico FROM 0:0:0:0:0:0:0:1 with message null
+RESPONSE: GET /favicon.ico -> Status: 200
+REQUEST: POST /admin FROM 0:0:0:0:0:0:0:1 with message success=true
+RESPONSE: POST /admin -> Status: 302
+REQUEST: GET /admin FROM 0:0:0:0:0:0:0:1 with message success=true
+RESPONSE: GET /admin -> Status: 200
+REQUEST: GET /static/css/custom.css FROM 0:0:0:0:0:0:0:1 with message null
+REQUEST: GET /static/js/app.js FROM 0:0:0:0:0:0:0:1 with message null
+RESPONSE: GET /static/js/app.js -> Status: 200
+RESPONSE: GET /static/css/custom.css -> Status: 200
+REQUEST: GET /favicon.ico FROM 0:0:0:0:0:0:0:1 with message null
+RESPONSE: GET /favicon.ico -> Status: 200
